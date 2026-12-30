@@ -9,3 +9,5 @@ file before it uses them. When it fetches a file, it sends nothing about you or 
 - [Posterrama itself](https://github.com/Posterrama/posterrama), free and open source, and the place for questions
 
 Files here are never changed or removed, so that every version can still be fetched.
+
+The folder `poster-maker/` is something else: the open files that [the poster maker](https://posterrama.app/poster/) uses.
